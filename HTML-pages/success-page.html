@@ -1,0 +1,264 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepStyle</title>
+    <!-- FONT AWESOME LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- CSS STYLE LINK -->
+    <link rel="stylesheet" href="../styles/success-page/style.css">
+    <script defer src="../scripts-files/index.js"></script>
+    <script defer src="../scripts-files/cart-utils.js"></script>
+
+<link rel="icon" href="../images/favicon.png" type="image/png">
+
+</head>
+<body>
+            <section class="login-sec"> 
+            <div style="display: flex;" class="login_box">
+                <a href="./1.0SignUp-page.html">Join Us</a>
+                <a href="./1.0SignUp-page.html">Sign in</a>
+            </div>
+
+            <div style="display: flex; display: none;" class="user_box">
+                <div ><label id="user_label"></label><i class="fa-regular fa-user"></i></div>
+                
+                <label id="Log_Out">Log Out</label>
+            </div>
+            </section> 
+
+        <header>
+        <nav>
+            <div class="container">
+                <div class="nav-logo">
+                    <h1 class="txt-style">StepStyle</h1>
+                </div>
+                <div class="nav-link">
+                    <ul>
+                        <li class="hideOnMobile">
+                            <a href="../index.html">Home</a>
+                        </li>                    
+                         <li class="hideOnMobile">
+                        <a href="./products.html">Products</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../index.html?id=#View_Collection">Categories</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../HTML-pages/about.html">Contact</a>
+                        </li>
+                    </ul>
+                    
+                    
+                    <ul class="sidebar">
+                        <li onclick=hideSidebar()><a><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+                        <li>
+                            <a href="../index.html">Home</a>
+                        </li>                    
+                         <li>
+                        <a href="./products.html">Products</a>
+                        </li>
+                        <li>
+                            <a href="../index.html?id=#View_Collection">Categories</a>
+                        </li>
+                        <li>
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li>
+                            <a href="#footer">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                
+                    <a href="#" onclick=showSidebar() class="menu-button"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a>
+            
+            </div>
+        </nav>
+    </header>
+  
+   <section class=" container" style="margin-top: 100px;">
+       <div class="success-box">
+           <i class="fa-solid fa-check"></i>
+       </div>
+       <h1 class="txt-align">Order Confirmed!</h1>
+       <p class="txt-align lg-tex">Thank you for your purchase</p>
+       <div class="Date_Time_box" >
+          <p class="txt-align lg-tex"> #ORD1759180150745 • <p id="orderTime" class="lg-tex"></p> </p>
+       </div>
+    <div class="position main-box">
+
+
+        <div class="customer-details">
+           <div class="box-1">
+            <h3 class="header-text">Shipping Address</h3>
+            <h4 class="sub-txt" id="full_name"></h4>
+            <h4 class="sub-txt" id="address"></h4>
+            <h4 class="sub-txt" id="locality"></h4>
+            <h4 class="sub-txt">Nigeria</h4>
+            <h4 class="sub-txt" id="phone_number"></h4>
+           </div>
+
+           <div class="box-2">
+            <h3 class="header-text ">Payment Method</h3>
+            <h4 class="sub-txt" id="payment_method">PayPal</h4>
+            <h3 class="header-text">Contact</h3>
+            <h4 class="sub-txt" id="contact"></h4>
+           </div>
+        </div>  
+    </div>
+
+    <div class="position info-box" >
+        <div class="info-icon">
+            <i class="fa-solid fa-circle-info"></i>
+        </div>
+        <div>
+
+            <h3 class="header-txt" style="color:rgb(11, 30, 71);">What's Next?</h3>
+            <ul class="sub-txt" style="color:rgb(28, 78, 185);">
+                <li>You'll receive an order confirmation email shortly</li>
+                <li>We'll send you tracking information once your order ships</li>
+                <li>Estimated delivery: 3-5 business days</li>
+                <li>Questions? Contact our support team anytime</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="buttons">
+     <a href="./products.html" class="">Continue Shopping</a>
+     <a href="../index.html" class="">Back to Home</a>
+    </div>
+    
+    
+   </section>
+
+    <footer id="footer">
+        <div class="footer_info">
+            <div class="footer_width about">
+                <h2>StepStyle</h2>
+                <p>
+                    Your ultimate destination for premium footwear. Step into style with our curated collection of shoes for every occasion.
+                </p>
+                <div class="social-media">
+                    <ul>
+                        <li><a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_width link">
+                 <h2>Shop</h2>
+                <ul>
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>                    
+                    <li>
+                        <a href="./products.html?collection=Men">Men's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Women">Women's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Kids">Kids Shoes</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="footer_width Contact">
+                <h2>Contact</h2>
+                <ul>
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        <p>
+                           Nigeria, abuja
+                        </p>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>                        
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nathanielameh41@gmail.com" target="_blank">nathanielameh41@gmail.com</a>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                         <a href="tel: +234 9118041231">+234 9118041231</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copy-rigth">
+                <p>© 2024 StepStyle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+
+            function formatOrderDate(date) {
+      // Get month name
+      const months = [
+        "January","February","March","April","May","June",
+        "July","August","September","October","November","December"
+      ];
+      const month = months[date.getMonth()];
+      const day = date.getDate();
+      const year = date.getFullYear();
+
+      // Format hours and minutes
+      let hours = date.getHours();
+      let minutes = date.getMinutes();
+      const ampm = hours >= 12 ? "PM" : "AM";
+
+      hours = hours % 12;
+      hours = hours ? hours : 12; 
+      minutes = minutes < 10 ? "0" + minutes : minutes;
+
+      return `${month} ${day}, ${year} at ${hours}:${minutes} ${ampm}`;
+    }
+
+    const now = new Date();
+    const formattedDate = formatOrderDate(now);
+
+    document.getElementById("orderTime").textContent =  formattedDate  ;
+
+
+    // get display ids
+     const full_name = document.getElementById("full_name")
+     const address = document.getElementById("address")
+     const locality = document.getElementById("locality")
+     const phone_number = document.getElementById("phone_number")
+     const payment = document.getElementById("payment_method")
+     const contact = document.getElementById("contact")
+
+    // display user details from local Storage
+    let customer_details = JSON.parse(localStorage.getItem("customer_details"))
+    let payment_method = localStorage.getItem("payment_method")
+     
+    full_name.textContent = customer_details.full_name
+    address.textContent = customer_details.address
+    locality.textContent = customer_details.locality
+    phone_number.textContent = customer_details.phone_number
+    contact.textContent = customer_details.contact
+
+    payment.textContent = payment_method
+
+                // ===============================
+            // Cart icon redirect
+            // ===============================
+            document.querySelector(".fa-bag-shopping").addEventListener("click", () => {
+                window.location.href = "./cart-page.html";
+            });
+    </script>
+
+
+
+
+</body>
+</html>

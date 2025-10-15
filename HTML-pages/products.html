@@ -1,0 +1,505 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepStyle</title>
+    <!-- FONT AWESOME LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- CSS STYLE LINK -->
+    <link rel="stylesheet" href="../styles/products-page/style.css">
+    <!-- js LINK -->
+    <script defer src="../scripts-files/index.js"></script>
+    <script defer src="../scripts-files/cart-utils.js"></script>
+
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+
+</head>
+
+<body>
+
+            <section class="login-sec"> 
+            <div style="display: flex;" class="login_box">
+                <a href="./1.0SignUp-page.html">Join Us</a>
+                <a href="./1.0SignUp-page.html">Sign in</a>
+            </div>
+
+            <div style="display: flex; display: none;" class="user_box">
+                <div ><label id="user_label"></label><i class="fa-regular fa-user"></i></div>
+                
+                <label id="Log_Out">Log Out</label>
+            </div>
+            </section> 
+
+            
+    <!-- Load products data -->
+    <script src="../scripts-files/products.js"></script>
+
+    
+    
+
+
+    <header>
+        <nav>
+            <div class="container">
+                <div class="nav-logo">
+                    <h1 class="txt-style">StepStyle</h1>
+                </div>
+                <div class="nav-link">
+                    <ul>
+                        <li class="hideOnMobile"><a href="../index.html">Home</a></li>
+                        <li class="hideOnMobile"><a href="#" id="showAll">Shop</a></li>
+                        <li class="hideOnMobile"><a href="#" data-collection="Men">Men</a></li>
+                        <li class="hideOnMobile"><a href="#" data-collection="Women">Women</a></li>
+                        <li class="hideOnMobile"><a href="#" data-collection="Kids">Kids</a></li>
+                        
+                    </ul>
+
+
+                    <ul class="sidebar">
+                        <li onclick=hideSidebar()><a ><svg xmlns="http://www.w3.org/2000/svg" height="26"
+                                    viewBox="0 96 960 960" width="26">
+                                    <path
+                                        d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+                                </svg></a></li>
+                        <li>
+                            <a href="../index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="#" id="showAll">Shop</a>
+                        </li>
+                        <li>
+                            <a href="#" data-collection="Men">Men</a>
+                        </li>
+                        <li>
+                            <a href="#" data-collection="Women">Women</a>
+                        </li>
+                        <li>
+                            <a href="#" data-collection="Kids">Kids</a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+
+                <a href="#" onclick=showSidebar() class="menu-button"><svg xmlns="http://www.w3.org/2000/svg"
+                        height="26" viewBox="0 96 960 960" width="26">
+                        <path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+                    </svg></a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main style="margin-top: 100px;">
+        <div class=" container">
+            <h1>All Products</h1>
+            <p class="p-txt">Discover our complete collection of premium footwear</p>
+        </div>
+
+
+        <section class="main-sec" style="margin-top: 30px; margin-bottom: 20px;" >
+            <div class="side-section">
+                <h2 class=" header-txt">Categories</h2>
+                <div class="      box-2">
+                    <ul class="ul-styling categories">
+                        <li data-category="All" tabindex="0">All</li>
+                        <li data-category="Athletic" tabindex="0">Athletic</li>
+                        <li data-category="Running" tabindex="0">Running</li>
+                        <li data-category="Casual" tabindex="0">Casual</li>
+                        <li data-category="Skate" tabindex="0">Skate</li>
+                        <li data-category="Lifestyle" tabindex="0">Lifestyle</li>
+                        <li data-category="Basketball" tabindex="0">Basketball</li>
+                        <li data-category="Retro" tabindex="0">Retro</li>
+                        <li data-category="Classic" tabindex="0">Classic</li>
+                        <li data-category="Training" tabindex="0">Training</li>
+                        <li data-category="Comfort" tabindex="0">Comfort</li>
+                        <li data-category="Fashion" tabindex="0">Fashion</li>
+                    </ul>
+                </div>
+                <hr>
+                <h2 class=" header-txt">Brands</h2>
+                <div class="box-2">
+                    <ul class="ul-styling brands">
+                        <li data-brand="All" tabindex="0">All</li>
+                        <li data-brand="Nike" tabindex="0">Nike</li>
+                        <li data-brand="Adidas" tabindex="0">Adidas</li>
+                        <li data-brand="Converse" tabindex="0">Converse</li>
+                        <li data-brand="Vans" tabindex="0">Vans</li>
+                        <li data-brand="New Balance" tabindex="0">New Balance</li>
+                        <li data-brand="Puma" tabindex="0">Puma</li>
+                        <li data-brand="Reebok" tabindex="0">Reebok</li>
+                        <li data-brand="Asics" tabindex="0">Asics</li>
+                        <li data-brand="Under Armour" tabindex="0">Under Armour</li>
+                        <li data-brand="Skechers" tabindex="0">Skechers</li>
+                        <li data-brand="Fila" tabindex="0">Fila</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="main-section">
+                <div class="main-section-header">
+                    <p class="p-txt">Showing Available Products</p>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+                        <h4 class="p-txt">Sort by: </h4>
+                        <select class="select">
+                            <option>Featured</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+
+                <div class="card-box " id="productGrid">
+
+                    <!-- <div class="card">
+                  <div class="top-box">
+                    <a href=""><img src="../images/products/Athletic/Nike_Air_Max_270.jpg" alt=""></a>
+                    <div><h3>Sale</h3></div>
+                  </div>
+
+                  <div class="down-box">
+                    <div class="box-1">
+                        <h3>Athletic</h3>
+                        <h4><i class="fa-solid fa-star"></i>4.8 (234 reviews)</h4>
+                    </div>
+                    <div class="box-2">
+                        <h3>Nike Air Max 270</h3>
+                    </div>
+                    <div class="box-3">
+                        <div>
+                         <h3>$149.99</h3>
+                        <h3 class="mainPrice">$179.99</h3>   
+                        </div>
+                        <a href="HTML-pages/product-details.html?id=4">View Details</a>
+                    </div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                  
+               </div>
+
+                <div class="card">
+                  <div class="top-box">
+                    <a href=""><img src="../images/products/Athletic/Nike_Air_Max_270.jpg" alt=""></a>
+                    <div><h3>Sale</h3></div>
+                  </div>
+
+                  <div class="down-box">
+                    <div class="box-1">
+                        <h3>Athletic</h3>
+                        <h4><i class="fa-solid fa-star"></i>4.8 (234 reviews)</h4>
+                    </div>
+                    <div class="box-2">
+                        <h3>Nike Air Max 270</h3>
+                    </div>
+                    <div class="box-3">
+                        <div>
+                         <h3>$149.99</h3>
+                        <h3 class="mainPrice">$179.99</h3>   
+                        </div>
+                        <a href="HTML-pages/product-details.html?id=4">Add to Cart</a>
+                    </div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                  
+               </div>
+
+                <div class="card">
+                  <div class="top-box">
+                    <a href=""><img src="../images/products/Athletic/Nike_Air_Max_270.jpg" alt=""></a>
+                    <div><h3>Sale</h3></div>
+                  </div>
+
+                  <div class="down-box">
+                    <div class="box-1">
+                        <h3>Athletic</h3>
+                        <h4><i class="fa-solid fa-star"></i>4.8 (234 reviews)</h4>
+                    </div>
+                    <div class="box-2">
+                        <h3>Nike Air Max 270</h3>
+                    </div>
+                    <div class="box-3">
+                        <div>
+                         <h3>$149.99</h3>
+                        <h3 class="mainPrice">$179.99</h3>   
+                        </div>
+                        <a href="HTML-pages/product-details.html?id=4">Add to Cart</a>
+                    </div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                  
+               </div>
+
+                <div class="card">
+                  <div class="top-box">
+                    <a href=""><img src="../images/products/Athletic/Nike_Air_Max_270.jpg" alt=""></a>
+                    <div><h3>Sale</h3></div>
+                  </div>
+
+                  <div class="down-box">
+                    <div class="box-1">
+                        <h3>Athletic</h3>
+                        <h4><i class="fa-solid fa-star"></i>4.8 (234 reviews)</h4>
+                    </div>
+                    <div class="box-2">
+                        <h3>Nike Air Max 270</h3>
+                    </div>
+                    <div class="box-3">
+                        <div>
+                         <h3>$149.99</h3>
+                        <h3 class="mainPrice">$179.99</h3>   
+                        </div>
+                        <a href="HTML-pages/product-details.html?id=4">Add to Cart</a>
+                    </div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                  
+               </div> -->
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer id="footer">
+        <div class="footer_info">
+            <div class="footer_width about">
+                <h2>StepStyle</h2>
+                <p>
+                    Your ultimate destination for premium footwear. Step into style with our curated collection of shoes for every occasion.
+                </p>
+                <div class="social-media">
+                    <ul>
+                        <li><a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_width link">
+                 <h2>Shop</h2>
+                <ul>
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>                    
+                    <li>
+                        <a href="./products.html?collection=Men">Men's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Women">Women's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Kids">Kids Shoes</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="footer_width Contact">
+                <h2>Contact</h2>
+                <ul>
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        <p>
+                           Nigeria, abuja
+                        </p>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>                        
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nathanielameh41@gmail.com" target="_blank">nathanielameh41@gmail.com</a>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                         <a href="tel: +234 9118041231">+234 9118041231</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copy-rigth">
+                <p>© 2024 StepStyle. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <script>
+
+        const productsContainer = document.getElementById("productGrid");
+        const select = document.querySelector("select");
+
+                function renderProducts(products) {
+        productsContainer.innerHTML = ""; // clear old
+
+        // Show only first 12 products
+        const visibleProducts = products.slice(0, 12);
+
+        visibleProducts.forEach(product => {
+            let productCard = `
+            <div class="card">
+                <div class="top-box">
+                <a href=""><img src=".${product.image}" alt=""></a>
+                ${product.onSales ? `<div><h3>Sale</h3></div>` : ''}
+                </div>
+                <div class="down-box">
+                <div class="box-1">
+                    <h3>${product.category}</h3>
+                    <h4><i class="fa-solid fa-star"></i>${product.rating}</h4>
+                </div>
+                <div class="box-2">
+                    <h3>${product.name}</h3>
+                </div>
+                <div class="box-3">
+                    <div>
+                    <h3>${product.price}</h3>
+                    ${product.onSales ? `<h3 class="mainPrice">${product.mainPrice || ''}</h3>` : ''}
+                    </div>
+                    <a href="./product-details.html?id=${product.id}">View Details</a>
+                </div>
+                </div>
+            </div>
+            `;
+            productsContainer.insertAdjacentHTML("beforeend", productCard);
+        });
+        }
+
+
+        //extract numeric price
+        function getPriceValue(product) {
+            return parseFloat(product.price.replace(/[^0-9.]/g, "")) || 0;
+        }
+
+        // initial render
+        renderProducts(Products);
+
+        // handle select change
+        select.addEventListener("change", () => {
+            let sorted = [...Products]; // copy array
+
+            if (select.value === "Price: Low to High") {
+                sorted.sort((a, b) => getPriceValue(a) - getPriceValue(b));
+            } else if (select.value === "Price: High to Low") {
+                sorted.sort((a, b) => getPriceValue(b) - getPriceValue(a));
+            } else {
+                // Featured = original order
+                sorted = [...Products];
+            }
+
+            renderProducts(sorted);
+        });
+
+
+        // CATEGORY FILTER
+        document.querySelectorAll(".categories li").forEach(li => {
+            li.addEventListener("click", () => {
+                const selectedCategory = li.getAttribute("data-category");
+
+                let filtered;
+                if (selectedCategory === "All") {
+                    filtered = Products;
+                } else {
+                    filtered = Products.filter(p => p.category === selectedCategory);
+                }
+
+                renderProducts(filtered);
+            });
+        });
+
+        // BRAND FILTER
+        document.querySelectorAll(".brands li").forEach(li => {
+            li.addEventListener("click", () => {
+                const selectedBrand = li.getAttribute("data-brand");
+
+                let filtered;
+                if (selectedBrand === "All") {
+                    filtered = Products;
+                } else {
+                    filtered = Products.filter(p => p.brand === selectedBrand);
+                }
+
+                renderProducts(filtered);
+            });
+        });
+
+
+
+
+// COLLECTION FILTER (Men / Women / Kids)
+document.querySelectorAll('nav a[data-collection]').forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault(); 
+    const collection = link.getAttribute('data-collection');
+
+    const filtered = Products.filter(p => p.collection === collection);
+    renderProducts(filtered);
+
+    if(collection.startsWith("M")){
+    document.querySelector('main .container h1').textContent = `Men's Collection`;
+    document.querySelector('main .container p').textContent = `Discover premium footwear designed for the modern man`;
+
+    }else if(collection.startsWith("W")){
+    document.querySelector('main .container h1').textContent = `Women's Collection`;
+    document.querySelector('main .container p').textContent = `Elegant and comfortable footwear for the modern woman`;
+
+    }else if(collection.startsWith("K")){
+    document.querySelector('main .container h1').textContent = `Kids Collection`;
+    document.querySelector('main .container p').textContent = `Fun and durable footwear for active little ones`;
+    }
+
+
+  });
+});
+
+
+
+
+document.getElementById("showAll").addEventListener("click", (e) => {
+  e.preventDefault();
+  renderProducts(Products);
+  document.querySelector('main .container h1').textContent = "All Products";
+  document.querySelector('main .container p').textContent = "Discover our complete collection of premium footwear";
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        // ===============================
+        // Cart icon redirect
+        // ===============================
+        document.querySelector(".fa-bag-shopping").addEventListener("click", () => {
+            window.location.href = "./cart-page.html";
+        });
+    </script>
+
+
+</body>
+
+</html>

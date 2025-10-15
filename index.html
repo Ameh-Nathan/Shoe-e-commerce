@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepStyle</title>
+    
+    <!-- FONT AWESOME LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- CSS STYLE LINK -->
+    <link rel="stylesheet" href="./styles/HomePage/style.css">
+    <!-- js LINK -->
+    <script defer src="./scripts-files/index.js"></script>
+    <script src="./scripts-files/cart-utils.js"></script>
+    
+    <link rel="icon" href="./images/favicon.png" type="image/png">
+</head>
+<body>
+
+      <!-- Load products data -->
+  <script src="./scripts-files/products.js"></script>
+
+
+    <header>
+    
+            <section class="login-sec"> 
+            <div style="display: flex;" class="login_box">
+                <a href="./HTML-pages/1.0SignUp-page.html">Join Us</a>
+                <a href="./HTML-pages/1.0SignUp-page.html">Sign in</a>
+            </div>
+
+            <div style="display: flex; display: none;" class="user_box">
+                <div ><label id="user_label"></label><i class="fa-regular fa-user"></i></div>
+                
+                <label id="Log_Out">Log Out</label>
+            </div>
+            </section>
+
+
+      <nav>
+         <div class="container">
+            <div class="nav-logo">
+                <h1 class="txt-style">StepStyle</h1>
+            </div>
+            <div class="nav-link">
+                <ul>
+                    <li class="hideOnMobile">
+                        <a href="index.html">Home</a>
+                    </li>                    
+                    <li class="hideOnMobile">
+                        <a href="./HTML-pages/products.html">Products</a>
+                    </li>
+                    <li class="hideOnMobile">
+                        <a href="index.html?id=#View_Collection">Categories</a>
+                    </li>
+                    <li class="hideOnMobile">
+                        <a  href="../HTML-pages/about.html">About</a>
+                    </li>
+                    <li class="hideOnMobile">
+                        <a href="#footer">Contact</a>
+                    </li>
+                </ul>
+                
+                
+                <ul class="sidebar">
+                    <li onclick=hideSidebar()><a ><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>                                       
+                         <li>
+                        <a href="./HTML-pages/products.html">Products</a>
+                        </li>
+                        <li>
+                            <a href="#View_Collection">Categories</a>
+                        </li>
+                        <li>
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li>
+                            <a href="#footer">Contact</a>
+                        </li>
+
+                </ul>
+            </div>
+            <div class="cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cart-count">0</span>
+            </div>
+            
+                <a href="#" onclick=showSidebar() class="menu-button"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a>
+        
+         </div>
+      </nav>
+   </header>
+
+    <section class="hero">
+      <div class="wrapper">
+        <img src="./images/hero_sec_img1.jpg" alt="">
+        <img src="./images/hero_sec_img2.jpg" alt="">
+        <img src="./images/hero_sec_img3.jpg" alt="">
+      </div> 
+      <div class="hero-content" >
+        <div class="box-content">
+            <h1 id="box-content-h1">Everyday Comfort</h1>
+            <p id="box-content-para">From morning commute to evening adventures, find shoes that keep you comfortable and stylish all day long.</p>
+            <a href="./HTML-pages/products.html">Shop Now</a>
+            <a href="#View_Collection">View Collection</a>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="Featured-products-sec" >
+        <div class="Category-txt">
+            <h2 class="txt-align">Featured Products</h2>
+            <p class="txt-align">Discover our handpicked selection of the season's most popular shoes</p>
+        </div>
+       
+        <div class="container Featured-products-container">
+
+            <!-- <div class="Featured-products-box" >
+            </div> -->
+
+            <div class="Featured-products-box" >
+
+
+
+
+                <div class="card">
+                  <div class="top-box">
+                    <a href=""><img src="./images/products/Athletic/Nike_Air_Max_270.jpg" alt=""></a>
+                    <div><h3>Sale</h3></div>
+                  </div>
+
+                  <div class="down-box">
+                    <div class="box-1">
+                        <h3>Athletic</h3>
+                        <h4><i class="fa-solid fa-star"></i>4.8 (234 reviews)</h4>
+                    </div>
+                    <div class="box-2">
+                        <h3>Nike Air Max 270</h3>
+                    </div>
+                    <div class="box-3">
+                        <div>
+                         <h3>$149.99</h3>
+                        <h3 class="mainPrice">$179.99</h3>   
+                        </div>
+                        <a href="HTML-pages/product-details.html?id=4">Add to Cart</a>
+                    </div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                  
+               </div>
+
+
+                <div class="card">
+                  <div class="top-box">
+                    <a href=""><img src="./images/products/Skate/Vans-old-Skool.jpg" alt=""></a>
+                  </div>
+
+                  <div class="down-box">
+                    <div class="box-1">
+                        <h3>Skate</h3>
+                        <h4><i class="fa-solid fa-star"></i>4.7 (189 reviews)</h4>
+                    </div>
+                    <div class="box-2">
+                        <h3>Vans old Skool</h3>
+                    </div>
+                    <div class="box-3">
+                        <div>
+                         <h3>$149.99</h3>  
+                        </div>
+                        <a href="HTML-pages/product-details.html?id=3">Add to Cart</a>
+                    </div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                  
+               </div>
+
+                <div class="card">
+                  <div class="top-box">
+                    <a href=""><img src="./images/products/Lifestyle/New-Balance-990v5.jpg" alt=""></a>
+                  </div>
+
+                  <div class="down-box">
+                    <div class="box-1">
+                        <h3>Lifestyle</h3>
+                        <h4><i class="fa-solid fa-star"></i>4.9 (156 reviews)</h4>
+                    </div>
+                    <div class="box-2">
+                        <h3>New Balance 990v5</h3>
+                    </div>
+                    <div class="box-3">
+                        <div>
+                         <h3>$189.99</h3>  
+                        </div>
+                        <a href="HTML-pages/product-details.html?id=1">Add to Cart</a>
+                    </div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                  
+               </div>
+
+
+            </div>
+
+            <div class="a-btn txt-align">
+              <a href="./HTML-pages/products.html" >View All Products</a>
+            </div>           
+
+        </div>
+
+    </section>
+
+    <section class="Category-sec" id="View_Collection">
+       
+        <div class="category-img-box">
+            <img src="./images/Category_sec-img.jpg" alt="Category_sec-img">
+            <div class="category-content">
+            <h2 class="txt-align">Shop by Category</h2>
+            <p class="txt-align">Find the perfect shoes for every member of your family</p>
+            </div>
+        </div>
+
+
+
+        <!-- <div class="Category-txt">
+            <h2 class="txt-align">Shop by Category</h2>
+            <p class="txt-align">Find the perfect shoes for every member of your family</p>
+        </div> -->
+
+        <div class="Category-box" >
+                 <!-- Men collections -->
+            <div class="Category-card">
+                <div class="img-box">
+                    <a href=""><img src="./images/Mens-shoe-collection.jpg" alt=""></a> 
+                </div>
+                <div class="content-box">
+                    <h2>Men's Collection</h2>
+                    <h3>Athletic & Casual</h3>
+                    <a href="./HTML-pages/products.html?collection=Men">Shop Now<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+                <!-- women collections -->
+            <div class="Category-card">
+                <div class="img-box">
+                    <a href=""><img src="./images/womens-shoe-collection.webp" alt=""></a> 
+                </div>
+                <div class="content-box">
+                    <h2>women's Collection</h2>
+                    <h3>Fashion & Comfort</h3>
+                    <a href="./HTML-pages/products.html?collection=Women">Shop Now<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+                <!-- Kids collections -->
+               <div class="Category-card">
+                <div class="img-box">
+                    <a href=""><img src="./images/Kids-shoe-collection.jpg" alt=""></a> 
+                </div>
+                <div class="content-box">
+                    <h2>Kids Collection</h2>
+                    <h3>Fun & Durable</h3>
+                    <a href="./HTML-pages/products.html?collection=Kids">Shop Now<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        
+    </section>
+
+
+    <section class="Featured-brands-sec">
+        <div class="Category-txt">
+            <h2 class="txt-align"> Featured Brands</h2>
+            <p class="txt-align">Shop from the world's leading footwear brands</p>
+        </div>
+
+        <div class="brands-role">
+            <div class="brands-box">
+               <img src="./images/products/Featured Brands/nike.png" alt="">
+               <h3>Nike</h3>
+            </div> 
+
+             <div class="brands-box">
+               <img src="./images/products/Featured Brands/adidas.png" alt="">
+               <h3>Adidas</h3>
+            </div>
+
+             <div class="brands-box">
+               <img src="./images/products/Featured Brands/puma.png" alt="">
+               <h3>Puma</h3>
+            </div>
+
+            <div class="brands-box">
+               <img src="./images/products/Featured Brands/star.png" alt="">
+               <h3>Converse</h3>
+            </div>
+
+            <div class="brands-box">
+               <img src="./images/products/Featured Brands/letter-v.png" alt="">
+               <h3>vans</h3>
+            </div>
+
+            <div class="brands-box">
+               <img src="./images/products/Featured Brands/blogger.png" alt="">
+               <h3>New Balance</h3>
+            </div>
+        </div>
+       
+
+    </section>
+
+    <footer id="footer">
+        <div class="footer_info">
+            <div class="footer_width about">
+                <h2>StepStyle</h2>
+                <p>
+                    Your ultimate destination for premium footwear. Step into style with our curated collection of shoes for every occasion.
+                </p>
+                <div class="social-media">
+                    <ul>
+                        <li><a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_width link">
+                 <h2>Shop</h2>
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>                    
+                    <li>
+                        <a href="./HTML-pages/products.html?collection=Men">Men's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./HTML-pages/products.html?collection=Women">Women's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./HTML-pages/products.html?collection=Kids">Kids Shoes</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="footer_width Contact">
+                <h2>Contact</h2>
+                <ul>
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        <p>
+                           Nigeria, abuja
+                        </p>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>                        
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nathanielameh41@gmail.com" target="_blank">nathanielameh41@gmail.com</a>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                         <a href="tel: +234 9118041231">+234 9118041231</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copy-rigth">
+                <p>© 2024 StepStyle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+               document.querySelector(".fa-bag-shopping").addEventListener("click", () => {
+           window.location.href = "./HTML-pages/cart-page.html";
+       });
+    </script>
+
+</body>
+</html>

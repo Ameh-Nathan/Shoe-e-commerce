@@ -1,0 +1,271 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepStyle</title>
+    <!-- FONT AWESOME LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- CSS STYLE LINK-->
+    <link rel="stylesheet" href="../styles/login&signUp/signUp.css">
+
+    <!-- js LINK -->
+    <script defer src="../scripts-files/index.js"></script>
+    <script defer src="../scripts-files/cart-utils.js"></script>
+<link rel="icon" href="../images/favicon.png" type="image/png">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <div class="nav-logo">
+                    <h1 class="txt-style">StepStyle</h1>
+                </div>
+                <div class="nav-link">
+                    <ul>
+                        <li class="hideOnMobile">
+                            <a href="../index.html">Home</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="#footer">Contact</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a id="Nav-btn">Sign Up</a>
+                        </li>
+                    </ul>
+
+
+                    <ul class="sidebar">
+                        <li onclick=hideSidebar()><a><svg xmlns="http://www.w3.org/2000/svg" height="26"
+                                    viewBox="0 96 960 960" width="26">
+                                    <path
+                                        d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+                                </svg></a></li>
+                        <li>
+                            <a href="../index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li>
+                            <a href="#footer">Contact</a>
+                        </li>
+                        <li>
+                            <a id="Nav-btn">Sign Up</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+
+                <a href="#" onclick=showSidebar() class="menu-button"><svg xmlns="http://www.w3.org/2000/svg"
+                        height="26" viewBox="0 96 960 960" width="26">
+                        <path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+                    </svg></a>
+
+            </div>
+        </nav>
+    </header>
+
+    <section style="display: flex; margin: 120px 0; gap: 130PX;">
+        <div class="img_box">
+            <img src="../images/login_img.png" alt="">
+        </div>
+
+        <div class="content_box signUp" style="display: none;">
+            <h1 class="header-txt">Create an account</h1>
+            <h3 class="lg-txt">Enter your details below</h3>
+
+
+            <form id="signup-form">
+                <input type="text" id="signup-name" placeholder="Name">
+                <input type="text" id="signup-email" placeholder="Email or Phone Number">
+                <input type="password" id="signup-password" placeholder="Password">
+            </form>
+            <button class="btn" id="signup-btn">Create Account</button>
+
+            <div class="bottom_box">
+                <h3 class="lg-txt">Already have account?</h3><a href="" class="lg-txt">Log in</a>
+            </div>
+
+        </div>
+
+        <div class="content_box  signIn">
+            <h1 class="header-txt">Log in to Exclusive</h1>
+            <h3 class="lg-txt">Enter your details below</h3>
+            <form id="login-form">
+                <input type="text" id="login-email" placeholder="Email or Phone Number">
+                <input type="password" id="login-password" placeholder="Password">
+            </form>
+            <button class="btn" id="login-btn">Log In</button>
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+    <footer id="footer">
+        <div class="footer_info">
+            <div class="footer_width about">
+                <h2>StepStyle</h2>
+                <p>
+                    Your ultimate destination for premium footwear. Step into style with our curated collection of shoes for every occasion.
+                </p>
+                <div class="social-media">
+                    <ul>
+                        <li><a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_width link">
+                 <h2>Shop</h2>
+                <ul>
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>                    
+                    <li>
+                        <a href="./products.html?collection=Men">Men's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Women">Women's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Kids">Kids Shoes</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="footer_width Contact">
+                <h2>Contact</h2>
+                <ul>
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        <p>
+                           Nigeria, abuja
+                        </p>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>                        
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nathanielameh41@gmail.com" target="_blank">nathanielameh41@gmail.com</a>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                         <a href="tel: +234 9118041231">+234 9118041231</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copy-rigth">
+                <p>© 2024 StepStyle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+
+
+        document.addEventListener("click", (e) => {
+            if (e.target && e.target.id === "Nav-btn") {
+                e.preventDefault();
+                console.log("show")
+                document.querySelector(".signUp").style.display = "block"
+                document.querySelector(".signIn").style.display = "none"
+            }
+        });
+
+        
+
+
+
+
+  // SIGN UP FUNCTIONALITY
+
+  document.getElementById("signup-btn").addEventListener("click", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("signup-name").value.trim();
+    const email = document.getElementById("signup-email").value.trim();
+    const password = document.getElementById("signup-password").value.trim();
+
+    if (!name || !email || !password) {
+      alert("Please fill in all fields");
+      return;
+    }
+
+    // Check if user already exists
+    const existingUser = JSON.parse(localStorage.getItem("users")) || [];
+    const userExists = existingUser.find(u => u.email === email);
+
+    if (userExists) {
+      alert("This email is already registered. Please log in.");
+      return;
+    }
+
+    // Save new user
+    existingUser.push({ name, email, password });
+    localStorage.setItem("users", JSON.stringify(existingUser));
+
+    alert("Account created successfully! Please log in.");
+    document.querySelector(".signUp").style.display = "none";
+    document.querySelector(".signIn").style.display = "block";
+  });
+
+
+  // LOGIN FUNCTIONALITY
+  document.getElementById("login-btn").addEventListener("click", function (e) {
+    e.preventDefault();
+
+    const email = document.getElementById("login-email").value.trim();
+    const password = document.getElementById("login-password").value.trim();
+
+    const users = JSON.parse(localStorage.getItem("users")) || [];
+    const validUser = users.find(u => u.email === email && u.password === password);
+
+    if (!validUser) {
+      alert("Invalid email or password");
+      return;
+    }
+
+    // Save logged-in user info
+    localStorage.setItem("currentUser", JSON.stringify(validUser));
+
+    alert(`Welcome back, ${validUser.name}!`);
+    window.location.href = "../index.html"; // redirect to home page
+  });
+
+
+
+
+
+
+
+
+
+        // ===============================
+        // Cart icon redirect
+        // ===============================
+        document.querySelector(".fa-bag-shopping").addEventListener("click", () => {
+            window.location.href = "./cart-page.html";
+        });
+
+    </script>
+
+
+</body>
+
+</html>

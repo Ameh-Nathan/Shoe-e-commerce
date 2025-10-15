@@ -1,0 +1,526 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepStyle</title>
+    <!-- FONT AWESOME LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- CSS STYLE LINK -->
+    <link defer rel="stylesheet" href="../styles/checkOut-Page/style.css">
+     <script defer src="../scripts-files/index.js"></script>
+     <script defer src="../scripts-files/cart-utils.js"></script>
+
+<link rel="icon" href="../images/favicon.png" type="image/png">
+
+</head>
+<body>
+
+            <section class="login-sec"> 
+            <div style="display: flex;" class="login_box">
+                <a href="./1.0SignUp-page.html">Join Us</a>
+                <a href="./1.0SignUp-page.html">Sign in</a>
+            </div>
+
+            <div style="display: flex; display: none;" class="user_box">
+                <div ><label id="user_label"></label><i class="fa-regular fa-user"></i></div>
+                
+                <label id="Log_Out">Log Out</label>
+            </div>
+            </section>    
+
+
+        <header>
+        <nav>
+            <div class="container">
+                <div class="nav-logo">
+                    <h1 class="txt-style">StepStyle</h1>
+                </div>
+                <div class="nav-link">
+                    <ul>
+                        <li class="hideOnMobile">
+                            <a href="../index.html">Home</a>
+                        </li>                    
+                         <li class="hideOnMobile">
+                        <a href="./products.html">Products</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../index.html?id=#View_Collection">Categories</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="#footer">Contact</a>
+                        </li>
+                    </ul>
+                    
+                    
+                    <ul class="sidebar">
+                        <li onclick=hideSidebar()><a><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+                        <li>
+                            <a href="../index.html">Home</a>
+                        </li>                    
+                         <li>
+                        <a href="./products.html">Products</a>
+                        </li>
+                        <li>
+                            <a href="../index.html?id=#View_Collection">Categories</a>
+                        </li>
+                        <li>
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li>
+                            <a href="#footer">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                
+                    <a href="#" onclick=showSidebar() class="menu-button"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a>
+            
+            </div>
+        </nav>
+    </header>
+
+       <section class="Checkout-sec container">
+        <h1 style="margin-top: 50px;">Checkout</h1>
+        <div class=" container">
+            <div class="form">
+                 <h2 class="header-txt">Contact Information</h2>
+                 <label for="Email" class="label-txt">Email Address *</label>
+                 <input type="email" id="Email" placeholder="Enter your email" class="input-txt margin-bottom">
+                 <p id="Email_message" style="color:red;"></p>
+                 <h2 class="header-txt">Shipping Information</h2>
+                 <div class="main-box">
+                    <div class="box-1">
+                       <label for="F-name" class="label-txt">First Name *</label>
+                       <input type="text" id="F-name" placeholder="First Name" class="input-txt">
+                       <p id="F_name_message" style="color:red;"></p>
+                    </div>
+                    <div class="box-2">
+                       <label for="L-name" class="label-txt">Last Name *</label>
+                       <input type="text" id="L-name" placeholder="Last Name" class="input-txt">
+                       <p id="L_name_message" style="color:red;"></p>
+                    </div>
+                 </div>
+
+                 <label for="address" class="label-txt">Address *</label>
+                 <input type="text" id="address" placeholder="Street address" class="input-txt">
+                 <p id="address_message" style="color:red;"></p>
+                 <div class="main-box">
+                    <div class="box1">
+                        <label for="city" class="label-txt">City *</label>
+                        <input type="text" id="city" placeholder="City" class="input-txt">
+                        <p id="city_message" style="color:red;"></p>
+                    </div>
+                    <div class="box2">
+                        <label for="state" class="label-txt">State *</label>
+                        <input type="text" id="state" placeholder="State" class="input-txt">
+                        <p id="state_message" style="color:red;"></p>
+                    </div>
+                    <div class="box3">
+                        <label for="ZipCode" class="label-txt">Zip Code *</label>
+                        <input type="text" id="ZipCode" placeholder="Zip code" class="input-txt">
+                        <p id="ZipCode_message" style="color:red;"></p>
+                    </div>
+                 </div>
+
+                <label for="phone" class="label-txt">Phone Number *</label>
+                <input type="tel" id="phone" placeholder="Phone number" class="input-txt margin-bottom">
+                <p id="tel_message" style="color:red;"></p>
+
+                <h2 class="header-txt">Payment Information</h2>
+                <div class="payment-method">
+                    <input type="radio" id="radio-1" name="group" value="card-payment" checked>
+                    <i class="fa-solid fa-credit-card"></i>
+                    <!-- <i class="fa-regular fa-credit-card"></i> -->
+                    <label for="radio-1" class="payment-method-txt">Credit/Debit Card</label>
+
+                    <input type="radio" id="radio-2" name="group" value="PayPal-payment">
+                    <i class="fa-brands fa-paypal"></i>
+                    <label for="radio-2" class="payment-method-txt">PayPal</label>
+                </div>   
+                
+                <div class="card-payment-box">
+                    <label for="card-num" class="label-txt">Card Number *</label>
+                    <input type="number" id="card-num" placeholder="1234 5678 9012 3456" class="input-txt"  maxlength="19">
+                     <p id="card_num_id" style="color:red;"></p>
+                    <div class="main-box">
+                        <div class="box1">
+                            <label for="E-date" class="label-txt" maxlength="5">Expiry Date *</label>
+                            <input type="text" id="E-date" placeholder="MM/YY" class="input-txt">
+                            <p id="E_date_id" style="color:red;"></p>
+                        </div>
+                        <div class="box2">
+                            <label for="cvv" class="label-txt" maxlength="4">CVV *</label>
+                            <input type="text" id="cvv" placeholder="123" class="input-txt">
+                            <p id="CVV_id" style="color:red;"></p>
+                        </div>
+                     </div>
+    
+                    <label for="card-N" class="label-txt">Name on Card *</label>
+                    <input type="text" id="card-N" placeholder="Name as it appears on card" class="input-txt margin-bottom">
+                    <p id="Card_N_id" style="color:red;"></p>
+                </div>
+
+                <div class="terms margin-bottom">
+                    <input type="checkbox" id="checkbox">
+                    <h4>I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a> *</h4>
+                </div>
+                <p id="T/C" style="color:red;"></p>
+
+                <button class="btn" id="submitBtn">
+                    Complete Order - $165.10
+                </button>
+
+            </div>
+        </div>
+       </section>
+
+
+    <footer id="footer">
+        <div class="footer_info">
+            <div class="footer_width about">
+                <h2>StepStyle</h2>
+                <p>
+                    Your ultimate destination for premium footwear. Step into style with our curated collection of shoes for every occasion.
+                </p>
+                <div class="social-media">
+                    <ul>
+                        <li><a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_width link">
+                 <h2>Shop</h2>
+                <ul>
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>                    
+                    <li>
+                        <a href="./products.html?collection=Men">Men's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Women">Women's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Kids">Kids Shoes</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="footer_width Contact">
+                <h2>Contact</h2>
+                <ul>
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        <p>
+                           Nigeria, abuja
+                        </p>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>                        
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nathanielameh41@gmail.com" target="_blank">nathanielameh41@gmail.com</a>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                         <a href="tel: +234 9118041231">+234 9118041231</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copy-rigth">
+                <p>© 2024 StepStyle. All rights reserved.</p>
+        </div>
+    </footer>
+
+     <script>
+            
+        const amount = localStorage.getItem("amount");
+ 
+        document.getElementById("submitBtn").textContent = `Complete Order - $${amount}`
+
+
+        document.querySelectorAll('input[name= "group"]').forEach(radio =>{
+        radio.addEventListener("change", () =>{
+            console.log("slected value ",radio.value)
+
+            if(radio.value === "PayPal-payment"){
+                document.querySelector(".card-payment-box").style.display = "none"
+                localStorage.setItem("payment_method", "Paypal")
+            }else if(radio.value === "card-payment"){
+                document.querySelector(".card-payment-box").style.display = "block"
+                localStorage.setItem("payment_method", "Credit Card")
+                card_verification(radio.value)
+            }
+        })
+    })
+           
+
+            // ===============================
+            // Get elements
+            // ===============================
+            const Email_message = document.getElementById("Email_message");
+            const F_name_message = document.getElementById("F_name_message");
+            const L_name_message = document.getElementById("L_name_message");
+            const address_message = document.getElementById("address_message");
+            const city_message = document.getElementById("city_message");
+            const state_message = document.getElementById("state_message");
+            const ZipCode_message = document.getElementById("ZipCode_message");
+            const tel_message = document.getElementById("tel_message");
+
+            const Email = document.getElementById("Email");
+            const F_name = document.getElementById("F-name");
+            const L_name = document.getElementById("L-name");
+            const address = document.getElementById("address");
+            const city = document.getElementById("city");
+            const state = document.getElementById("state");
+            const ZipCode = document.getElementById("ZipCode");
+            const tel = document.getElementById("phone");
+
+            // Card payment fields
+            const card_payment = document.getElementById("radio-1");
+            const card_number = document.getElementById("card-num");
+            const Expiry_date = document.getElementById("E-date");
+            const cvv = document.getElementById("cvv");
+            const card_name = document.getElementById("card-N");
+
+            // Card error messages
+            const card_number_M = document.getElementById("card_num_id");
+            const Expiry_date_M = document.getElementById("E_date_id");
+            const cvv_M = document.getElementById("CVV_id");
+            const card_name_M = document.getElementById("Card_N_id");
+
+            // Terms & conditions
+            const TC = document.getElementById("T/C");
+            const checkbox = document.getElementById("checkbox");
+
+            // ===============================
+            // Validation on submit
+            // ===============================
+            document.getElementById("submitBtn").addEventListener("click", (event) => {
+                event.preventDefault(); // stop reload
+
+                if (Email.value.trim() === "") {
+                Email_message.textContent = "Email is required";
+                Email.style.border = "1px solid red";
+                return;
+                }
+                if (F_name.value.trim() === "") {
+                F_name_message.textContent = "First name is required";
+                F_name.style.border = "1px solid red";
+                return;
+                }
+                if (L_name.value.trim() === "") {
+                L_name_message.textContent = "Last name is required";
+                L_name.style.border = "1px solid red";
+                return;
+                }
+                if (address.value.trim() === "") {
+                address_message.textContent = "Address is required";
+                address.style.border = "1px solid red";
+                return;
+                }
+                if (city.value.trim() === "") {
+                city_message.textContent = "City is required";
+                city.style.border = "1px solid red";
+                return;
+                }
+                if (state.value.trim() === "") {
+                state_message.textContent = "State is required";
+                state.style.border = "1px solid red";
+                return;
+                }
+                if (ZipCode.value.trim() === "") {
+                ZipCode_message.textContent = "Zip Code is required";
+                ZipCode.style.border = "1px solid red";
+                return;
+                }
+                if (tel.value.trim() === "") {
+                tel_message.textContent = "Phone number is required";
+                tel.style.border = "1px solid red";
+                return;
+                }
+
+                // Card payment validations
+                if (card_payment.checked) {
+                if (card_number.value.trim() === "") {
+                    card_number_M.textContent = "Card number is required";
+                    card_number.style.border = "1px solid red";
+                    return;
+                }
+                if (Expiry_date.value.trim() === "") {
+                    Expiry_date_M.textContent = "Expiry date is required";
+                    Expiry_date.style.border = "1px solid red";
+                    return;
+                }
+                if (cvv.value.trim() === "") {
+                    cvv_M.textContent = "CVV is required";
+                    cvv.style.border = "1px solid red";
+                    return;
+                }
+                if (card_name.value.trim() === "") {
+                    card_name_M.textContent = "Card name is required";
+                    card_name.style.border = "1px solid red";
+                    return;
+                }
+                }
+
+                if (!checkbox.checked) {
+                TC.textContent = "You must agree to the terms and conditions";
+                return;
+                }
+
+
+
+                 // get user details
+
+                full_name = F_name.value.trim() + " " + L_name.value.trim()
+                Address = address.value.trim()
+                locality = city.value.trim() + ", " + state.value.trim() + " " + ZipCode.value.trim()
+                phone_number = tel.value.trim()
+                contact = Email.value.trim()
+
+
+                const customer_details = {
+                    full_name: full_name,
+                    Address: Address,
+                    locality: locality,
+                    phone_number: phone_number,
+                    contact: contact 
+                }
+
+
+                 // Save to localStorage
+                 localStorage.setItem("customer_details", JSON.stringify(customer_details));
+
+
+
+
+                // console.log(full_name)
+                // console.log(Address)
+                // console.log(locality)
+                // console.log(phone_number)
+
+
+
+                // ✅ Success
+                simulatePaymentAndNavigate();
+            });
+
+            // ===============================
+            // Clear errors on input (moved OUTSIDE submitBtn handler)
+            // ===============================
+            Email.addEventListener("input", () => {
+                Email_message.textContent = "";
+                Email.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            F_name.addEventListener("input", () => {
+                F_name_message.textContent = "";
+                F_name.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            L_name.addEventListener("input", () => {
+                L_name_message.textContent = "";
+                L_name.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            address.addEventListener("input", () => {
+                address_message.textContent = "";
+                address.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            city.addEventListener("input", () => {
+                city_message.textContent = "";
+                city.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            state.addEventListener("input", () => {
+                state_message.textContent = "";
+                state.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            ZipCode.addEventListener("input", () => {
+                ZipCode_message.textContent = "";
+                ZipCode.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            tel.addEventListener("input", () => {
+                tel_message.textContent = "";
+                tel.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            card_number.addEventListener("input", () => {
+                card_number_M.textContent = "";
+                card_number.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            Expiry_date.addEventListener("input", () => {
+                Expiry_date_M.textContent = "";
+                Expiry_date.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            cvv.addEventListener("input", () => {
+                cvv_M.textContent = "";
+                cvv.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            card_name.addEventListener("input", () => {
+                card_name_M.textContent = "";
+                card_name.style.border = "2px rgb(207, 206, 206) solid";
+            });
+
+            checkbox.addEventListener("click", () => {
+                TC.textContent = "";
+            });
+
+
+            
+            function simulatePaymentAndNavigate() {
+            const btn = document.getElementById('submitBtn');
+
+        
+            btn.disabled = true;
+            btn.classList.add('loading');
+
+           
+            btn.innerHTML = '<span class="spinner"></span>Processing payment...';
+
+        
+            setTimeout(() => {
+             
+                btn.innerHTML = 'Payment successful ✓';
+
+                localStorage.removeItem("cart")
+
+                setTimeout(() => {
+
+                window.location.href = './success-page.html';
+                }, 800); 
+            }, 2000); 
+            }
+
+
+
+
+            // ===============================
+            // Cart icon redirect
+            // ===============================
+            document.querySelector(".fa-bag-shopping").addEventListener("click", () => {
+                window.location.href = "./cart-page.html";
+            });
+            </script>
+
+
+
+</body>
+</html>

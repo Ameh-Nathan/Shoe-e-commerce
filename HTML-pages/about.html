@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StepStyle</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  
+      <!-- js LINK -->
+    <script defer src="../scripts-files/index.js"></script>
+    <script defer src="../scripts-files/products.js"></script>
+
+<link rel="icon" href="../images/favicon.png" type="image/png">
+
+  <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+
+
+
+    .about-hero {
+      text-align: center;
+      padding: 100px 20px 60px;
+      background: black;
+      color: #fff;
+    }
+
+    .about-hero h2 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .about-hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .about-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      padding: 80px 10%;
+      flex-wrap: wrap;
+    }
+
+    .about-section img {
+      width: 420px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .about-text {
+      max-width: 500px;
+    }
+
+    .about-text h3 {
+      font-size: 30px;
+      /* color: #f15a29; */
+      color: black;
+      margin-bottom: 10px;
+    }
+
+    .about-text p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 80px;
+      background-color: #f9f9f9;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .stat-box h3 {
+      font-size: 36px;
+      /* color: #f15a29; */
+      color: black;
+      margin: 0;
+    }
+
+    .stat-box p {
+      margin: 5px 0 0;
+      color: #555;
+      font-size: 16px;
+    }
+
+/*  footer */
+
+footer{
+  background-color: #263238;
+  color: #fff;
+  /* padding: 2em; */
+}
+
+footer ul{
+  list-style: none;
+}
+
+.footer_info{
+  width: 87%;
+  margin: 0 auto;
+  display: flex;
+  padding: 50px 0;
+}
+
+.footer_info .footer_width{
+  padding: 0 15px;
+}
+
+.footer_info h2{
+  margin-bottom: 20px;
+}
+
+.about , .contact{
+  width: 40%;
+}
+
+.link{
+  width: 20%;
+}
+
+.about {
+  margin-right: 30px;
+  margin-bottom: 30px;
+}
+
+.social-media{
+  margin-top: 30px;
+}
+
+.social-media ul{
+  list-style: none;
+  display: flex;
+}
+
+.social-media ul li a{
+  display: flex;
+  margin-right: 50px;
+  width: 50px;
+  height: 50px;
+  padding-top: 12px;
+  background-color: transparent;
+  border: 1px solid #fff;
+  text-decoration: none;
+  text-align: center;
+  color: #fff;
+}
+
+.social-media ul li a:hover{
+  background-color: #fff;
+  color: black;
+}
+
+.link ul li{
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.link ul li a{
+  display: flex;
+  text-decoration: none;
+  color: #fff;
+}
+
+.link ul li a:hover{
+  color: rgb(37 99 235 / 1);
+}
+
+.Contact ul li{
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.Contact ul li span{
+  margin-right: 15px;
+}
+
+.Contact ul li p:hover{
+  color: rgb(37 99 235 / 1);
+}
+
+.Contact ul li a:hover{
+  color: rgb(37 99 235 / 1);
+}
+
+.Contact ul li a{
+  text-decoration: none;
+  color: #fff;
+}
+
+.copy-rigth{
+  padding: 15px 0;
+  text-align: center;
+  background-color: rgb(88, 88, 88);
+}
+ 
+
+    html{
+  scroll-behavior: smooth;
+}
+.login-sec{
+  background-color: rgb(234, 234, 234);
+  display: flex;
+  justify-content: end;
+  padding: 7px;
+  padding-right: 30px;
+}
+
+.login-sec a{
+  /* border: solid 1px black; */
+  border-left: solid 1px black;
+  border-right: solid 1px black;
+  padding-right: 10px;
+  padding-left: 5px;
+  text-decoration: none;
+  color: black;
+  /* display: none; */
+}
+
+.login-sec #Log_Out{
+  /* border: solid 1px black; */
+  border-left: solid 1px black;
+  border-right: solid 1px black;
+  padding-right: 10px;
+  padding-left: 5px;
+  color: black; 
+  cursor: pointer;
+}
+
+.login-sec #user_label{
+  border-left: solid 1px black;
+  /* border-right: solid 1px black; */
+  padding-right: 10px;
+  padding-left: 5px;
+  color: black;
+  cursor: pointer;
+}
+
+
+.login-sec label:hover{
+  color: rgb(123, 123, 123);
+}
+
+.login-sec a:hover{
+  color: rgb(123, 123, 123);
+}
+
+/* NAVIGETION BAR */
+
+
+
+.container{
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+nav{
+  line-height: 2;
+  /* position: fixed; */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #fff;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+  
+}
+
+nav a{
+  text-decoration: none;
+  color: hsl(0, 0%, 42%);
+  font-size: 1.1rem;
+}
+
+nav ul{
+  list-style: none;
+}
+
+nav .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-link ul:first-of-type{
+  display: flex;
+}
+
+.nav-link ul li a{
+  padding: 10px ;
+  display: block;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.5s;
+} 
+
+.nav-link ul li a:hover{
+    color: black;
+}
+
+.txt-style{
+ font-family: "Pacifico", cursive;
+ font-weight: 600;
+ color: hsl(0, 0%, 13%);
+}
+
+.cart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+    padding: 0.5em;
+    position: relative;
+}
+
+.cart i{
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+
+.cart span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+    font-size: 1em;
+    border-radius: 50px;
+    background-color: red;
+    color: white;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+     /* Responsive sider bar */
+    .sidebar{
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100vh;
+      width: 250px;
+      z-index: 999;
+      background-color: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.67);
+      display: none;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+    } 
+    
+    .sidebar li{
+      width: 100%;
+    }
+
+    .sidebar a{
+      color: black;
+      width: 100%;
+    }
+
+    .sidebar a:hover{
+      background-color: #f0f0f0;
+    }
+
+    .menu-button{
+      display: none;
+    }
+
+/* NAVIGETION BAR 👆👆*/
+
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-section img {
+        width: 90%;
+      }
+      .stats{
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+
+            /* Responsive
+    Mobile Devices: 319px — 480px */
+    @media  (max-width: 480px) {
+
+
+    .about , .contact, .link{
+      width: 100%;
+    }
+
+    .footer_info {
+      flex-direction: column;
+    }
+
+
+    .hideOnMobile{
+      display: none;
+    }
+
+    .menu-button{
+      display: block;
+    }
+
+    .content{
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+    }
+
+
+
+
+
+}
+
+
+  /* Responsive
+   iPads and Tablets: 481px — 1200px */
+    @media (min-width: 481px) and (max-width: 1200px) {
+
+    .about , .contact{
+      width: 35%;
+    }
+
+    .link{
+      width: 30%;
+    }
+
+    .hideOnMobile{
+      display: none;
+    }
+
+    .menu-button{
+      display: block;
+    }
+
+    .sidebar{
+      width: 100%;
+    }
+
+    .content{
+       display: flex;
+       flex-direction: column;
+    }
+
+
+
+}
+  </style>
+</head>
+<body>
+
+  <!-- <header>
+    <h1>StepStyle</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header> -->
+
+
+            <section class="login-sec"> 
+            <div style="display: flex;" class="login_box">
+                <a href="./1.0SignUp-page.html">Join Us</a>
+                <a href="./1.0SignUp-page.html">Sign in</a>
+            </div>
+
+            <div style="display: flex; display: none;" class="user_box">
+                <div ><label id="user_label"></label><i class="fa-regular fa-user"></i></div>
+                
+                <label id="Log_Out">Log Out</label>
+            </div>
+            </section>         
+
+
+        <header>
+        <nav>
+            <div class="container">
+                <div class="nav-logo">
+                    <h1 class="txt-style">StepStyle</h1>
+                </div>
+                <div class="nav-link">
+                    <ul>
+                        <li class="hideOnMobile">
+                            <a href="../index.html">Home</a>
+                        </li>                    
+                         <li class="hideOnMobile">
+                        <a href="./products.html">Products</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../index.html?id=#View_Collection">Categories</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="#footer">Contact</a>
+                        </li>
+                    </ul>
+                    
+                    
+                    <ul class="sidebar">
+                        <li onclick=hideSidebar()><a><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+                        <li>
+                            <a href="../index.html">Home</a>
+                        </li>                    
+                         <li>
+                        <a href="./products.html">Products</a>
+                        </li>
+                        <li>
+                            <a href="../index.html?id=#View_Collection">Categories</a>
+                        </li>
+                        <li>
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li>
+                            <a href="#footer">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                
+                    <a href="#" onclick=showSidebar() class="menu-button"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a>
+            
+            </div>
+        </nav>
+    </header>
+
+
+  <section class="about-hero">
+    <h2>About StepStyle</h2>
+    <p>StepStyle is your ultimate destination for stylish, comfortable, and durable footwear designed to match your lifestyle.</p>
+  </section>
+
+  <section class="about-section">
+    <img src="../images/login_img.png" alt="StepStyle Shoe Display">
+    <div class="about-text">
+      <h3>Who We Are</h3>
+      <p>Founded in 2024, StepStyle is a modern footwear brand that blends comfort, quality, and fashion. We believe your shoes should make you feel confident in every step you take — whether you're hitting the streets, the gym, or the runway.</p>
+      <p>We’re passionate about providing affordable, trendy, and sustainable footwear options for men, women, and kids worldwide.</p>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat-box">
+      <h3>10k+</h3>
+      <p>Happy Customers</p>
+    </div>
+    <div class="stat-box">
+      <h3>500+</h3>
+      <p>Products Sold</p>
+    </div>
+    <div class="stat-box">
+      <h3>15</h3>
+      <p>Countries Reached</p>
+    </div>
+  </section>
+
+    <footer id="footer">
+        <div class="footer_info">
+            <div class="footer_width about">
+                <h2>StepStyle</h2>
+                <p>
+                    Your ultimate destination for premium footwear. Step into style with our curated collection of shoes for every occasion.
+                </p>
+                <div class="social-media">
+                    <ul>
+                        <li><a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_width link">
+                 <h2>Shop</h2>
+                <ul>
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>                    
+                    <li>
+                        <a href="./products.html?collection=Men">Men's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Women">Women's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Kids">Kids Shoes</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="footer_width Contact">
+                <h2>Contact</h2>
+                <ul>
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        <p>
+                           Nigeria, abuja
+                        </p>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>                        
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nathanielameh41@gmail.com" target="_blank">nathanielameh41@gmail.com</a>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                         <a href="tel: +234 9118041231">+234 9118041231</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copy-rigth">
+                <p>© 2024 StepStyle. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

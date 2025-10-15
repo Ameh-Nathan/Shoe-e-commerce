@@ -1,0 +1,409 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepStyle</title>
+    
+        <!-- FONT AWESOME LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- CSS STYLE LINK -->
+    <link rel="stylesheet" href="../styles/cartPage/style.css">
+        <script defer src="../scripts-files/index.js"></script>
+    <script src="../scripts-files/cart-utils.js"></script>
+
+<link rel="icon" href="../images/favicon.png" type="image/png">
+
+</head>
+<body>
+
+            <section class="login-sec"> 
+            <div style="display: flex;" class="login_box">
+                <a href="./1.0SignUp-page.html">Join Us</a>
+                <a href="./1.0SignUp-page.html">Sign in</a>
+            </div>
+
+            <div style="display: flex; display: none;" class="user_box">
+                <div ><label id="user_label"></label><i class="fa-regular fa-user"></i></div>
+                
+                <label id="Log_Out">Log Out</label>
+            </div>
+            </section>    
+
+
+        <header>
+        <nav>
+            <div class="container">
+                <div class="nav-logo">
+                    <h1 class="txt-style">StepStyle</h1>
+                </div>
+                <div class="nav-link">
+                    <ul>
+                        <li class="hideOnMobile">
+                            <a href="../index.html">Home</a>
+                        </li>                    
+                         <li class="hideOnMobile">
+                        <a href="./products.html">Products</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../index.html?id=#View_Collection">Categories</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li class="hideOnMobile">
+                            <a href="#footer">Contact</a>
+                        </li>
+                    </ul>
+                    
+                    
+                    <ul class="sidebar">
+                        <li onclick=hideSidebar()><a ><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+                        <li>
+                            <a href="../index.html">Home</a>
+                        </li>                    
+                         <li>
+                        <a href="./products.html">Products</a>
+                        </li>
+                        <li>
+                            <a href="../index.html?id=#View_Collection">Categories</a>
+                        </li>
+                        <li>
+                            <a href="../HTML-pages/about.html">About</a>
+                        </li>
+                        <li>
+                            <a href="#footer">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                
+                    <a href="#" onclick=showSidebar() class="menu-button"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a>
+            
+            </div>
+        </nav>
+    </header>
+
+
+   <section class="Order-Summary container">
+       <h1 class="pagename">Shopping Cart</h1>
+        <div class="main-box">
+            <div class="box-1">
+
+                <!-- <div class="box-card">
+                    <div class="view-details">
+                        <div class="img-div">
+                            <img src="../images/products/Athletic/shoe.jpg" alt="">
+                            <span>1</span>
+                        </div>
+                        <div class="content-div">
+                            <h2>Adidas Ultraboost 22</h2>
+                            <h4>Size: 10.5 | Color: Black/White</h4>
+                            <h3>$189.99</h3>
+                            <span><h4>15 items in stock</h4></span>
+                        </div>
+                    </div>
+                    <div class="action-div">
+                        <h4>Quantity</h4>
+                        <input type="number" min="1" placeholder="1" >
+                        <i class="fa-solid fa-trash"></i>
+                    </div>
+                </div> -->
+
+            </div>
+            <div class="box-2">
+                <div class="Summary-box">
+                    <h2>Order Summary</h2>
+                    <div class="Subtotal-box">
+                        <h4>Subtotal</h4>
+                        <h3 id="subtotal">$0</h3>
+                    </div>
+                    <div class="Shipping-box">
+                        <h4>Shipping</h4>
+                        <h3 id="shipping">Free</h3>
+                    </div>
+                    <div class="Tax-box">
+                        <h4>Tax</h4>
+                        <h3 id="tax">$0</h3>
+                    </div>
+                    <div class="total-price-box">
+                        <h3>Total</h3>
+                        <h3 id="total">$0</h3>
+                    </div>
+                    <div class="btns">
+                        <a class="Checkout-btn" id="CheckoutBtn" style="cursor: pointer;">Proceed to Checkout</a>
+                        <a href="./products.html" class="back-btn">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="modal">
+
+        <div class="modal-content">
+            <div style=" display: flex; justify-content: end; margin: 10px; ">
+                <i class="fa-solid fa-x " style="cursor: pointer;" ></i>
+            </div>
+         <div style="
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            flex-direction: column;
+           margin-top: 40px;
+         ">
+         <h2>Choose How You Would Like To Check out</h2>
+
+         <div style="display: flex;" class="modal-main">
+
+         <div class="modal-content-box">
+            <h3>Check out as a member</h3>
+            <p>Use your Member sign-in for StepStyle.com</p>
+            <div class="link-box">
+            <a href="./1.0SignUp-page.html">Login</a>
+            <a href="./1.0SignUp-page.html">Sign Up</a>
+            </div>
+
+         </div>
+
+         <div class="modal-content-box">
+            <h3>Check out as a Guest</h3>
+            <p>You can create a free StepStyle Member Profile at any point during the Checkout process</p>
+            <div class="link-box">
+                <a href="./check-out-page.html">Guest Checkout</a>
+            </div>
+         </div>
+         </div>            
+         </div>
+
+
+
+            
+        </div>
+    
+    </div>
+
+
+    <footer id="footer">
+        <div class="footer_info">
+            <div class="footer_width about">
+                <h2>StepStyle</h2>
+                <p>
+                    Your ultimate destination for premium footwear. Step into style with our curated collection of shoes for every occasion.
+                </p>
+                <div class="social-media">
+                    <ul>
+                        <li><a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_width link">
+                 <h2>Shop</h2>
+                <ul>
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>                    
+                    <li>
+                        <a href="./products.html?collection=Men">Men's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Women">Women's Shoes</a>
+                    </li>
+                    <li>
+                        <a href="./products.html?collection=Kids">Kids Shoes</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="footer_width Contact">
+                <h2>Contact</h2>
+                <ul>
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                        <p>
+                           Nigeria, abuja
+                        </p>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span>                        
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nathanielameh41@gmail.com" target="_blank">nathanielameh41@gmail.com</a>
+                    </li>
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                         <a href="tel: +234 9118041231">+234 9118041231</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copy-rigth">
+                <p>© 2024 StepStyle. All rights reserved.</p>
+        </div>
+    </footer>
+
+   
+
+   <script>
+
+    document.querySelector(".fa-x").addEventListener("click", () => {
+        document.querySelector(".modal").style.display = "none"
+    })
+
+
+            // =============================
+            // Check if user is logged in
+            // =============================
+    document.getElementById("CheckoutBtn").addEventListener("click", () => {
+                
+                const loggedInUser = JSON.parse(localStorage.getItem("currentUser"));
+
+                const modal = document.querySelector(".modal");
+
+                if (loggedInUser) {
+                console.log("✅ Logged in as:", loggedInUser.name);
+                window.location.href =  "./check-out-page.html";
+                } else {
+
+                modal.style.display = "flex"; 
+                
+                }
+
+            });
+
+
+
+
+
+
+
+        // Get Cart products
+        let cart = JSON.parse(localStorage.getItem("cart")) || []; 
+
+        let cartContainer = document.querySelector(".box-1");
+        let subtotalEl = document.getElementById("subtotal");
+        let shippingEl = document.getElementById("shipping");
+        let taxEl = document.getElementById("tax");
+        let totalEl = document.getElementById("total");
+
+        let shipping = 0;      // Free shipping for now
+        let taxRate = 0.075; 
+
+        // RENDER CART
+        function renderCart() {
+        cartContainer.innerHTML = "";
+
+        if (cart.length === 0) {
+            cartContainer.innerHTML = `
+            <div class="empty-cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <h2>Your cart is empty</h2>
+                <p>Add some items to your cart to see them here.</p>
+                <a href="./products.html" class="shop-now-btn">Shop Now</a>
+            </div>
+            `;
+            document.getElementById("CheckoutBtn").style.display = "none"
+            updateSummary();
+            return;
+        }
+
+        cart.forEach((product, index) => {
+            let productCard = `
+            <div class="box-card">
+                <div class="view-details">
+                <div class="img-div">
+                    <img src="${product.image}" alt="">
+                    <span>${product.quantity}</span>
+                </div>
+                <div class="content-div">
+                    <h2>${product.name}</h2>
+                    <h4>Size: ${product.size} | Color: ${product.color}</h4>
+                    <h3>${product.price}</h3>
+                    <span><h4>${product.stock} items in stock</h4></span>
+                </div>
+                </div>
+                <div class="action-div">
+                <h4>Quantity</h4>
+                <input type="number" min="1" class="quantityInput" data-index="${index}" value="${product.quantity}">
+                <i class="fa-solid fa-trash deletebtn" data-index="${index}"></i>
+                </div>
+            </div>
+            `;
+
+            cartContainer.innerHTML += productCard;
+        });
+
+        updateSummary();
+        }
+
+        // UPDATE SUMMARY
+        function updateSummary() {
+        let subtotal = 0;
+
+        cart.forEach(item => {
+            // ensure price is numeric
+            let priceNum = typeof item.price === "string" ? parseFloat(item.price.replace("$", "")) : item.price;
+            subtotal += priceNum * item.quantity;
+        });
+
+        let tax = subtotal * taxRate;
+        let total = subtotal + shipping + tax;
+
+        subtotalEl.textContent = "$" + subtotal.toFixed(2);
+        shippingEl.textContent = "$" + shipping.toFixed(2);
+        taxEl.textContent = "$" + tax.toFixed(2);
+        totalEl.textContent = "$" + total.toFixed(2);
+
+        total = total.toFixed(2);
+        localStorage.setItem("amount", total);
+
+        localStorage.setItem("cart", JSON.stringify(cart));
+        }
+
+        // HANDLE EVENTS (event delegation for efficiency)
+        cartContainer.addEventListener("input", (e) => {
+        if (e.target.classList.contains("quantityInput")) {
+            let index = e.target.dataset.index;
+            let newQty = parseInt(e.target.value);
+
+            // check stock + valid number
+            let stock = cart[index].stock;
+            if (isNaN(newQty) || newQty < 1) newQty = 1;
+            if (newQty > stock) newQty = stock;
+
+            cart[index].quantity = newQty;
+            e.target.value = newQty;
+
+            updateSummary();
+        }
+        });
+
+        cartContainer.addEventListener("click", (e) => {
+        if (e.target.classList.contains("deletebtn")) {
+            let index = e.target.dataset.index;
+            cart.splice(index, 1);
+            localStorage.setItem("cart", JSON.stringify(cart));
+            renderCart(); // re-render cart
+        }
+        });
+
+        // INITIAL RENDER
+        renderCart();
+
+
+
+
+            
+
+
+            </script>
+
+
+</body>
+</html>
